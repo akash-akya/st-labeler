@@ -1,0 +1,18 @@
+{
+  "name": "@review-tool/app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun src/index.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.888.0",
+    "@review-tool/review-contracts": "workspace:*",
+    "@review-tool/review-core": "workspace:*",
+    "@review-tool/task-classification": "workspace:*",
+    "@review-tool/task-splits": "workspace:*",
+    "hono": "^4.8.2",
+    "valibot": "^1.0.0"
+  }
+}

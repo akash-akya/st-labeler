@@ -1,0 +1,13 @@
+{
+  "name": "@review-tool/task-classification",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@review-tool/review-contracts": "workspace:*",
+    "@review-tool/review-core": "workspace:*"
+  }
+}

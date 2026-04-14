@@ -1,0 +1,12 @@
+.bun-install/
+.bun-tmp/
+.direnv/
+.env.local
+.tmux/
+.document-evals-tabspaces-session.el
+node_modules/
+.review-tool-cache/
+coverage/
+dist/
+.DS_Store
+*.log
